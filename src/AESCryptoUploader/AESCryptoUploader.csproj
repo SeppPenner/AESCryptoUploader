@@ -25,7 +25,7 @@
         <PackageReference Include="MegaApiClient" Version="1.11.0" />
         <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
         <PackageReference Include="Serilog.Sinks.File" Version="8.0.0" />
-        <PackageReference Include="SharpAESCrypt" Version="3.0.0" />
+        <PackageReference Include="SharpAESCrypt" Version="3.0.1" />
     </ItemGroup>
 
     <ItemGroup>
